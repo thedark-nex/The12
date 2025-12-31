@@ -1,0 +1,1 @@
+console.log("Placeholder script for The12 by Naji Resort website");
